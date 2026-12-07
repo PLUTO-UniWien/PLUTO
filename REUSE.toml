@@ -11,6 +11,12 @@ path = [
   "AGENTS.md",
   "CITATION.cff",
   "DEVELOPMENT.md",
+  "docs/designs/Prototypes-agg.key",
+  "docs/designs/Prototypes-agg.pdf",
+  "docs/designs/Prototypes.key",
+  "docs/designs/Prototypes.pdf",
+  "docs/paper.pdf",
+  "docs/supplement.pdf",
   "LICENSE",
   "README.md",
   "REUSE.toml",
@@ -23,6 +29,9 @@ path = [
   "packages/cms/README.md",
   "packages/cms/config/**",
   "packages/cms/database/**",
+  "packages/cms/exports/export_20250330153618.tar.gz",
+  "packages/cms/exports/export_20250522110302.tar.gz",
+  "packages/cms/favicon.png",
   "packages/cms/package.json",
   "packages/cms/public/robots.txt",
   "packages/cms/public/uploads/.gitkeep",
@@ -44,6 +53,9 @@ path = [
   "packages/web/package.json",
   "packages/web/postcss.config.mjs",
   "packages/web/public/.gitkeep",
+  "packages/web/public/logo-digitize.png",
+  "packages/web/public/logo-uniwien.png",
+  "packages/web/public/pluto-og-image-generic.png",
   "packages/web/scripts/**",
   "packages/web/src/**/*.css",
   "packages/web/src/**/*.ts",
@@ -53,6 +65,14 @@ path = [
   "pnpm-workspace.yaml",
 ]
 SPDX-FileCopyrightText = "2025 University of Vienna, Faculty of Computer Science, Research Group Visualization and Data Analysis"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+  "packages/web/public/logo-pluto.png",
+  "packages/web/src/app/favicon.ico",
+]
+SPDX-FileCopyrightText = "2025 University of Vienna, Department of Political Science"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
