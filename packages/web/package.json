@@ -2,6 +2,7 @@
   "name": "web",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "pnpm run copy-cms-types && pnpm -w run format && next dev --turbopack",
     "build": "next build",

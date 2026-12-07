@@ -14,3 +14,7 @@ PLUTO can be used by anyone wanting to know how much public value the use of dat
 You do not need to have access to proprietary or any other highly specialised information to use this tool - but it is helpful to know the basic conditions under which data is used, and by whom. In a nutshell, the more a specific instance of data use benefits people and communities without putting individuals or groups at risk, the higher the public value.
 
 This repository is the embodiment of the Public Value Assessment Tool. To get started with development take a look at the [DEVELOPMENT.md](DEVELOPMENT.md) file.
+
+## License
+
+PLUTO is available under the [MIT License](LICENSE). Copyright © 2025 University of Vienna, Faculty of Computer Science, Research Group Visualization and Data Analysis.
